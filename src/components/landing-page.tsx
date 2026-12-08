@@ -663,8 +663,11 @@ export default function LandingPage() {
             </div>
           </div>
         </section>
+
       </main>
+      
       <footer className="wrap">
+
         <div>
           <a className="brand" href="#top" aria-label="Continuous Sanity home">
             <img
@@ -673,8 +676,10 @@ export default function LandingPage() {
               height="38"
               alt=""
             />
+            
             <span>Continuous Sanity</span>
           </a>
+
           <p>Built in Blantyre, Malawi.</p>
         </div>
         <nav aria-label="Footer">
@@ -682,8 +687,23 @@ export default function LandingPage() {
           <a href="mailto:hello@continuoussanity.com">Contact</a>
           <a href="#product">Product</a>
         </nav>
+ 
+
+
         <span>© 2026 Continuous Sanity</span>
+                                  <a
+  href="https://devhub.best/projects/continuous-sanity?utm_source=badge"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <img
+    src="https://r2.direasy-multi-tenant.focusapps.app/uploads/616d0b1a-3979-4b8c-94d1-b4f1fedd3ead/1783239702078/53yqmim54zv/featured-on-light.svg"
+    alt="Featured on DevHub"
+    style={{ height: "130px", width: "auto" }}
+  />
+</a>
       </footer>
+      
     </div>
   );
 }
